@@ -50,8 +50,9 @@
 					<tr>
 						<td>${field.status}</td>
 						<td>
-							<input type="hidden" name="targetList[${loop.index}].identifier" id="input_${field.status}" value="${field.identifier}" />
-							<span id="label_${field.status}">${field.title}</span>
+							<input type="hidden" name="targetList[${loop.index}].identifier" id="input_${field.status}" value="${fn:escapeXml(field.identifier)}" />
+							<%-- The title is written by whoever can rename the page, and read here by a site administrator --%>
+							<span id="label_${field.status}">${fn:escapeXml(field.title)}</span>
 						</td>
 						<td style="text-align: center;">
 							<ui:pageSelector fieldId="input_${field.status}" label="${empty field.identifier ? selectLabel : modifyLabel}" displayFieldId="label_${field.status}" includeChildren="false"
