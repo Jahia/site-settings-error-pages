@@ -3,6 +3,7 @@
 <jnt = 'http://www.jahia.org/jahia/nt/1.0'>
 <jmix = 'http://www.jahia.org/jahia/mix/1.0'>
 
+// The former settings screen. Kept so that the content of existing sites keeps a known type.
 [jnt:customErrorPages] > jnt:content, mix:title, jmix:studioOnly, jmix:siteComponent
 
 [jnt:settingsErrorPages] > nt:base

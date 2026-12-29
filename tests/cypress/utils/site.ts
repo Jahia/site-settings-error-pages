@@ -11,17 +11,15 @@ export const STATUSES = ['400', '401', '403', '404', '500'];
 export const SETTINGS_NODE = 'settings-error-pages';
 
 /**
- * The settings screen. Jahia opens it in an iframe of the site administration, from the
- * route that register.js adds. The view is a template of the site node, not of jnt:customErrorPages.
+ * The settings screen: a page of the site administration, at the route that the module registers.
  */
-export const settingsUrl = (siteKey: string, language = 'en'): string =>
-    `/cms/editframe/default/${language}/sites/${siteKey}.manage-error-page-template.html`;
+export const settingsUrl = (siteKey: string): string => `/jahia/administration/${siteKey}/${MODULE_ID}`;
 
 export const liveUrl = (path: string, language = 'en'): string => `/cms/render/live/${language}${path}.html`;
 
 /**
  * Creates an empty site on the Bootstrap 5 starter template set, with this module enabled.
- * The settings screen refuses a site on templates-system: it is not accessible in edit mode.
+ * The page picker needs a site that opens in edit mode, and a site on templates-system refuses it.
  */
 export const setupSite = (siteKey: string): void => {
     cy.login();

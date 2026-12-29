@@ -7,6 +7,11 @@ import {jsErrorsLogger} from '@jahia/cypress';
 // Cypress fails the test on an uncaught exception by default.
 jsErrorsLogger.setStrategy(jsErrorsLogger.STRATEGY.failAfterEach);
 jsErrorsLogger.enable();
+// Modules of Jahia 8.2.3.x ask for older shared libraries than the ones of app-shell 4.1
+jsErrorsLogger.setAllowedJsWarnings([
+    'Unsatisfied version',
+    'No satisfying version'
+]);
 
 // eslint-disable-next-line @typescript-eslint/no-var-requires
 require('cypress-terminal-report/src/installLogsCollector')();

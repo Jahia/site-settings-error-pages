@@ -1,0 +1,43 @@
+{
+  "label": {
+    "sitesettingserrorpages": "Fehler-Seiten Management",
+    "description": "Wählen Sie die Seite, die diese Website für jeden Fehler anzeigt. Für einen Fehler ohne Seite erscheint die Standard-Fehlerseite von Jahia. Besucher sehen die Seite nur, wenn sie veröffentlicht ist.",
+    "caption": "Seite für jeden Fehler",
+    "status": "Fehler",
+    "page": "Name der Seite",
+    "actions": "Aktionen",
+    "select": "Auswählen",
+    "selectFor": "Auswählen einer Seite für den Fehler {{status}}",
+    "modify": "Bearbeiten",
+    "modifyFor": "Bearbeiten der Seite für den Fehler {{status}}",
+    "remove": "Entfernen",
+    "removeFor": "Entfernen der Seite für den Fehler {{status}}",
+    "noPage": "Keine Seite",
+    "missing": "Die Seite existiert nicht mehr",
+    "save": "Speichern",
+    "saving": "Wird gespeichert…",
+    "cancel": "Abbrechen",
+    "loading": "Fehlerseiten werden geladen…",
+    "retry": "Erneut versuchen"
+  },
+  "statuses": {
+    "400": "Ungültige Anfrage",
+    "401": "Anmeldung erforderlich",
+    "403": "Zugriff verweigert",
+    "404": "Seite nicht gefunden",
+    "500": "Serverfehler"
+  },
+  "messages": {
+    "saved": "Die Einstellungen sind gespeichert und veröffentlicht.",
+    "cancelled": "Die Änderungen wurden verworfen.",
+    "removed": "Die Seite für den Fehler {{status}} ist entfernt. Speichern Sie, um die Änderung zu übernehmen.",
+    "selected": "Die Seite „{{title}}“ ist für den Fehler {{status}} ausgewählt. Speichern Sie, um die Änderung zu übernehmen."
+  },
+  "errors": {
+    "load": "Die Fehlerseiten können nicht geladen werden.",
+    "save": "Die Fehlerseiten sind nicht gespeichert. Versuchen Sie es erneut, oder bitten Sie Ihren Administrator, das Serverprotokoll zu prüfen.",
+    "notPublished": "Die Einstellungen sind gespeichert, aber nicht veröffentlicht: Besucher sehen weiterhin die vorherigen Fehlerseiten. Speichern Sie erneut, um sie zu veröffentlichen.",
+    "picker": "Die Seitenauswahl ist nicht verfügbar. Laden Sie die Seite neu.",
+    "foreignPage": "Wählen Sie eine Seite dieser Website."
+  }
+}

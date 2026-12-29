@@ -12,7 +12,7 @@ export default defineConfig({
     viewportWidth: 1366,
     viewportHeight: 768,
     watchForFileChanges: false,
-    defaultCommandTimeout: 10000,
+    defaultCommandTimeout: 15000,
     retries: {
         runMode: 1,
         openMode: 0

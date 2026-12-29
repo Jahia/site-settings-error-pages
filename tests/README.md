@@ -77,14 +77,16 @@ pages, map a status to a page the way the module stores it, and build the URLs.
 
 | Spec | Checks |
 |---|---|
-| `01-settings-screen` | The settings screen lists the five statuses, shows the title of a mapped page, saves and publishes a choice, and removes a cleared mapping |
+| `01-settings-screen` | The settings screen lists the five statuses, shows the title of a mapped page, saves and publishes the page chosen in the page picker, removes a cleared mapping, restores the stored pages on Cancel, and shows a failed save or publication |
 | `02-error-page-rendering` | In live, a missing page renders the page mapped to 404 with the 404 status, and the default error page once the mapping is removed |
+| `03-page-title-escaping` | The settings screen prints the title of a mapped page as text |
+| `04-permissions` | A site administrator who is not root saves and publishes. Other users, unknown statuses and pages of another site are refused |
 
-The settings screen is the view `manage-error-page-template` of the site node, at
-`/cms/editframe/default/<lang>/sites/<siteKey>.manage-error-page-template.html`. Jahia opens it in an
-iframe from the route that `register.js` adds to the site administration. A site on
-`templates-system` refuses edit mode, so `assets/provisioning.yml` installs
-`bootstrap5-templates-starter` and its dependencies, and the test sites use it.
+The settings screen is a React page of the site administration, at
+`/jahia/administration/<siteKey>/site-settings-error-pages`. It needs app-shell 4.1, which
+`assets/provisioning.yml` installs. A site on `templates-system` refuses edit mode, so the same file
+installs `bootstrap5-templates-starter` and its dependencies, and the test sites use it. The helpers
+in `cypress/utils/settingsPage.ts` drive the page and the page picker of Jahia.
 
 ## Results
 

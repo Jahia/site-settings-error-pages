@@ -1,0 +1,43 @@
+{
+  "label": {
+    "sitesettingserrorpages": "Gestión de páginas de error",
+    "description": "Elija la página que este sitio muestra para cada error. Un error sin página muestra la página de error predeterminada de Jahia. Los visitantes ven la página solo si está publicada.",
+    "caption": "Página de cada error",
+    "status": "Error",
+    "page": "Nombre de la página",
+    "actions": "Acciones",
+    "select": "Seleccionar",
+    "selectFor": "Seleccionar una página para el error {{status}}",
+    "modify": "Editar",
+    "modifyFor": "Editar la página del error {{status}}",
+    "remove": "Eliminar",
+    "removeFor": "Eliminar la página del error {{status}}",
+    "noPage": "Ninguna página",
+    "missing": "La página ya no existe",
+    "save": "Guardar",
+    "saving": "Guardando…",
+    "cancel": "Cancelar",
+    "loading": "Cargando las páginas de error…",
+    "retry": "Reintentar"
+  },
+  "statuses": {
+    "400": "Solicitud incorrecta",
+    "401": "Inicio de sesión necesario",
+    "403": "Acceso denegado",
+    "404": "Página no encontrada",
+    "500": "Error del servidor"
+  },
+  "messages": {
+    "saved": "La configuración está guardada y publicada.",
+    "cancelled": "Los cambios se han descartado.",
+    "removed": "La página del error {{status}} se ha eliminado. Guarde para aplicar el cambio.",
+    "selected": "La página «{{title}}» está seleccionada para el error {{status}}. Guarde para aplicar el cambio."
+  },
+  "errors": {
+    "load": "No se pueden cargar las páginas de error.",
+    "save": "Las páginas de error no se han guardado. Inténtelo de nuevo o pida a su administrador que consulte el registro del servidor.",
+    "notPublished": "La configuración está guardada pero no publicada: los visitantes siguen viendo las páginas de error anteriores. Guarde de nuevo para publicarla.",
+    "picker": "El selector de páginas no está disponible. Vuelva a cargar la página.",
+    "foreignPage": "Elija una página de este sitio."
+  }
+}
