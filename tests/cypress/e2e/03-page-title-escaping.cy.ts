@@ -1,5 +1,6 @@
 import {createUser, deleteUser, getNodeByPath, grantRoles, setNodeProperty} from '@jahia/cypress';
-import {addTitledPage, clearErrorPages, mapErrorPage, settingsUrl, useSite} from '../utils/site';
+import {addTitledPage, clearErrorPages, mapErrorPage, useSite} from '../utils/site';
+import {openSettings, pageTitle} from '../utils/settingsPage';
 
 // SEC-409: whoever can rename a page chooses the title that the settings screen shows to a site
 // administrator. The screen must show that title as text and never parse it as markup.
@@ -51,12 +52,11 @@ describe('Page titles on the error pages settings screen', () => {
             });
 
             cy.login(siteAdmin, secret);
-            cy.visit(settingsUrl(siteKey));
-            cy.get('#input_404').should('have.value', uuid);
+            openSettings(siteKey);
             // The whole title is printed, and none of it became an element.
-            cy.get('#label_404').should('have.text', payload);
-            cy.get('#label_404').children().should('have.length', 0);
-            cy.get('form[name="jahiaAdmin"] img').should('not.exist');
+            pageTitle('404').should('have.text', payload);
+            pageTitle('404').children().should('have.length', 0);
+            cy.get('[data-ssep-role="settings"] img').should('not.exist');
             cy.window().then(win => {
                 expect((win as unknown as {sec409Fired?: boolean}).sec409Fired, 'handler of the title').to.equal(undefined);
             });
