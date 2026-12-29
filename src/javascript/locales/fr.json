@@ -1,7 +1,7 @@
 {
   "label": {
     "sitesettingserrorpages": "Gestion des pages d'erreur",
-    "description": "Choisissez la page que ce site affiche pour chaque erreur. Une erreur sans page affiche la page d'erreur par défaut de Jahia.",
+    "description": "Choisissez la page que ce site affiche pour chaque erreur. Une erreur sans page affiche la page d'erreur par défaut de Jahia. Les visiteurs voient la page seulement si elle est publiée.",
     "caption": "Page de chaque erreur",
     "status": "Erreur",
     "page": "Nom de la page",
@@ -28,7 +28,7 @@
     "500": "Erreur du serveur"
   },
   "messages": {
-    "saved": "Les pages d'erreur sont enregistrées et publiées.",
+    "saved": "Les paramètres sont enregistrés et publiés.",
     "cancelled": "Les modifications sont annulées.",
     "removed": "La page de l'erreur {{status}} est supprimée. Enregistrez pour appliquer la modification.",
     "selected": "La page « {{title}} » est sélectionnée pour l'erreur {{status}}. Enregistrez pour appliquer la modification."
@@ -36,7 +36,7 @@
   "errors": {
     "load": "Les pages d'erreur ne peuvent pas être chargées.",
     "save": "Les pages d'erreur ne sont pas enregistrées. Réessayez, ou demandez à votre administrateur de consulter le journal du serveur.",
-    "notPublished": "Les pages d'erreur sont enregistrées mais pas publiées : les visiteurs voient toujours les précédentes. Enregistrez à nouveau pour les publier.",
+    "notPublished": "Les paramètres sont enregistrés mais pas publiés : les visiteurs voient toujours les pages d'erreur précédentes. Enregistrez à nouveau pour les publier.",
     "picker": "Le sélecteur de pages n'est pas disponible. Rechargez la page.",
     "foreignPage": "Choisissez une page de ce site."
   }

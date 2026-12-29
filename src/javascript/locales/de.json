@@ -1,7 +1,7 @@
 {
   "label": {
     "sitesettingserrorpages": "Fehler-Seiten Management",
-    "description": "Wählen Sie die Seite, die diese Website für jeden Fehler anzeigt. Für einen Fehler ohne Seite erscheint die Standard-Fehlerseite von Jahia.",
+    "description": "Wählen Sie die Seite, die diese Website für jeden Fehler anzeigt. Für einen Fehler ohne Seite erscheint die Standard-Fehlerseite von Jahia. Besucher sehen die Seite nur, wenn sie veröffentlicht ist.",
     "caption": "Seite für jeden Fehler",
     "status": "Fehler",
     "page": "Name der Seite",
@@ -28,7 +28,7 @@
     "500": "Serverfehler"
   },
   "messages": {
-    "saved": "Die Fehlerseiten sind gespeichert und veröffentlicht.",
+    "saved": "Die Einstellungen sind gespeichert und veröffentlicht.",
     "cancelled": "Die Änderungen wurden verworfen.",
     "removed": "Die Seite für den Fehler {{status}} ist entfernt. Speichern Sie, um die Änderung zu übernehmen.",
     "selected": "Die Seite „{{title}}“ ist für den Fehler {{status}} ausgewählt. Speichern Sie, um die Änderung zu übernehmen."
@@ -36,7 +36,7 @@
   "errors": {
     "load": "Die Fehlerseiten können nicht geladen werden.",
     "save": "Die Fehlerseiten sind nicht gespeichert. Versuchen Sie es erneut, oder bitten Sie Ihren Administrator, das Serverprotokoll zu prüfen.",
-    "notPublished": "Die Fehlerseiten sind gespeichert, aber nicht veröffentlicht: Besucher sehen weiterhin die vorherigen. Speichern Sie erneut, um sie zu veröffentlichen.",
+    "notPublished": "Die Einstellungen sind gespeichert, aber nicht veröffentlicht: Besucher sehen weiterhin die vorherigen Fehlerseiten. Speichern Sie erneut, um sie zu veröffentlichen.",
     "picker": "Die Seitenauswahl ist nicht verfügbar. Laden Sie die Seite neu.",
     "foreignPage": "Wählen Sie eine Seite dieser Website."
   }

@@ -1,7 +1,7 @@
 {
   "label": {
     "sitesettingserrorpages": "Gestión de páginas de error",
-    "description": "Elija la página que este sitio muestra para cada error. Un error sin página muestra la página de error predeterminada de Jahia.",
+    "description": "Elija la página que este sitio muestra para cada error. Un error sin página muestra la página de error predeterminada de Jahia. Los visitantes ven la página solo si está publicada.",
     "caption": "Página de cada error",
     "status": "Error",
     "page": "Nombre de la página",
@@ -28,7 +28,7 @@
     "500": "Error del servidor"
   },
   "messages": {
-    "saved": "Las páginas de error están guardadas y publicadas.",
+    "saved": "La configuración está guardada y publicada.",
     "cancelled": "Los cambios se han descartado.",
     "removed": "La página del error {{status}} se ha eliminado. Guarde para aplicar el cambio.",
     "selected": "La página «{{title}}» está seleccionada para el error {{status}}. Guarde para aplicar el cambio."
@@ -36,7 +36,7 @@
   "errors": {
     "load": "No se pueden cargar las páginas de error.",
     "save": "Las páginas de error no se han guardado. Inténtelo de nuevo o pida a su administrador que consulte el registro del servidor.",
-    "notPublished": "Las páginas de error están guardadas pero no publicadas: los visitantes siguen viendo las anteriores. Guarde de nuevo para publicarlas.",
+    "notPublished": "La configuración está guardada pero no publicada: los visitantes siguen viendo las páginas de error anteriores. Guarde de nuevo para publicarla.",
     "picker": "El selector de páginas no está disponible. Vuelva a cargar la página.",
     "foreignPage": "Elija una página de este sitio."
   }
