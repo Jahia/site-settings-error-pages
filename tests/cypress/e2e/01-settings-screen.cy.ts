@@ -1,5 +1,5 @@
 import {addTitledPage, clearErrorPages, mapErrorPage, mappedTarget, publishSite, STATUSES, useSite} from '../utils/site';
-import {clickAction, message, openSettings, pageTitle, pickPage, save, shouldHaveNoPage, stubSave} from '../utils/settingsPage';
+import {clickAction, message, openSettings, pageTitle, pickPage, save, shouldBeAccessible, shouldHaveNoPage, stubSave} from '../utils/settingsPage';
 
 describe('The error pages settings screen', () => {
     const siteKey = 'ssepsettings';
@@ -13,7 +13,7 @@ describe('The error pages settings screen', () => {
 
     it('lists each status with no page when no status is mapped', () => {
         openSettings(siteKey);
-        cy.get('h1').should('have.text', 'Error Pages Management');
+        cy.contains('h1', /^Error Pages Management$/).should('be.visible');
         cy.get('[data-ssep-status]').should(rows => {
             expect([...rows].map(row => row.getAttribute('data-ssep-status'))).to.deep.equal(STATUSES);
         });
@@ -24,10 +24,7 @@ describe('The error pages settings screen', () => {
         addTitledPage(siteKey, 'accessible', 'Accessible page').then(uuid => {
             mapErrorPage(siteKey, '404', uuid);
             openSettings(siteKey);
-            cy.injectAxe();
-            cy.checkA11y('[data-ssep-role="settings"]', {
-                runOnly: {type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag2aaa', 'wcag21a', 'wcag21aa', 'wcag22aa']}
-            });
+            shouldBeAccessible();
         });
     });
 

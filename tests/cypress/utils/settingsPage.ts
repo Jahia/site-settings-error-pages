@@ -55,3 +55,13 @@ export const stubSave = (result: Record<string, unknown>): void => {
         request.reply(Array.isArray(request.body) ? request.body.map(() => result) : result);
     }).as('save');
 };
+
+/** Checks the settings against WCAG 2.2 AAA and logs the elements that fail. */
+export const shouldBeAccessible = (): void => {
+    cy.injectAxe();
+    cy.checkA11y('[data-ssep-role="settings"]', {
+        runOnly: {type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag2aaa', 'wcag21a', 'wcag21aa', 'wcag22aa']}
+    }, violations => {
+        violations.forEach(({id, nodes}) => cy.log(`${id}: ${nodes.map(node => node.html).join(' ')}`));
+    });
+};

@@ -83,7 +83,6 @@ export const ErrorPagesTable = ({pages, isDisabled, onSelect, onRemove}) => {
                                             data-ssep-action="clear"
                                             size="big"
                                             variant="ghost"
-                                            color="danger"
                                             label={t('label.remove')}
                                             aria-label={t('label.removeFor', {status})}
                                             isDisabled={isDisabled}

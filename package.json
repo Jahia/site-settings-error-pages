@@ -8,9 +8,9 @@
     "watch": "vite build --watch",
     "clean": "rimraf *.log src/main/resources/javascript/apps",
     "clean:all": "yarn clean && rimraf node_modules node",
-    "lint:js": "eslint --ext js,jsx src",
-    "lint:js:fix": "yarn lint:js --fix src",
-    "lint:scss": "stylelint \"src/**/*.scss\"",
+    "lint:js": "eslint --ext js,jsx src/javascript",
+    "lint:js:fix": "yarn lint:js --fix",
+    "lint:scss": "stylelint \"src/javascript/**/*.scss\"",
     "lint:scss:fix": "yarn lint:scss --fix",
     "test": "vitest run --coverage",
     "lint": "yarn lint:scss && yarn lint:js"
