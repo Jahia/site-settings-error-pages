@@ -1,6 +1,6 @@
 {
   "name": "@jahia/site-settings-error-pages",
-  "version": "2.6.0-SNAPSHOT",
+  "version": "3.0.0-SNAPSHOT",
   "type": "module",
   "description": "Settings of the error pages of a Jahia site",
   "scripts": {
