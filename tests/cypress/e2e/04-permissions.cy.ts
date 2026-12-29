@@ -33,8 +33,11 @@ describe('The permissions of the error pages settings', () => {
     before(() => {
         cy.apolloClient();
         cy.login();
-        createUser(siteAdmin, secret);
-        createUser(editor, secret);
+        // Recover from a run that stopped before its after() hook: the password changes with each run
+        [siteAdmin, editor].forEach(user => {
+            deleteUser(user);
+            createUser(user, secret);
+        });
         grantRoles(`/sites/${siteKey}`, ['site-administrator'], siteAdmin, 'USER');
         grantRoles(`/sites/${siteKey}`, ['editor-in-chief'], editor, 'USER');
     });
