@@ -1,3 +1,4 @@
+/* global globalThis */
 import React, {useEffect, useState} from 'react';
 import PropTypes from 'prop-types';
 import {useMutation, useQuery} from '@apollo/client';
@@ -42,12 +43,12 @@ export const ErrorPages = ({siteKey}) => {
     }, [loaded]);
 
     const handleSelect = page => {
-        if (!window.CE_API?.openPicker) {
+        if (!globalThis.CE_API?.openPicker) {
             setMessage({kind: 'error', text: t('errors.picker')});
             return;
         }
 
-        window.CE_API.openPicker({
+        globalThis.CE_API.openPicker({
             type: 'page',
             value: page.missing ? undefined : page.pageId,
             site: siteKey,
@@ -100,7 +101,7 @@ export const ErrorPages = ({siteKey}) => {
                         <p role="alert" className={styles.ssep_missing}>{t('errors.load')}</p>
                         <Button size="big" label={t('label.retry')} onClick={() => refetch()}/>
                     </Paper>
-                ) : <p role="status">{t('label.loading')}</p>}
+                ) : <p><output>{t('label.loading')}</output></p>}
             </LayoutContent>
         );
     }
