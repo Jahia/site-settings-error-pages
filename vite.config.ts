@@ -48,7 +48,8 @@ export default defineConfig(({mode}) => ({
         coverage: {
             provider: 'v8',
             include: ['src/javascript/**/*.{js,jsx}'],
-            exclude: ['src/javascript/__mocks__/**']
+            exclude: ['src/javascript/__mocks__/**'],
+            reporter: ['text', 'lcov']
         }
     }
 }));

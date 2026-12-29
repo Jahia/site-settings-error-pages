@@ -8,14 +8,14 @@ import styles from './ErrorPages.module.scss';
  */
 export const Message = ({message}) => (
     <>
-        <div role="status" aria-live="polite" className={styles.ssep_srOnly}>
+        <output aria-live="polite" className={styles.ssep_srOnly}>
             {message && message.kind !== 'error' ? message.text : ''}
-        </div>
+        </output>
         <div role="alert" aria-live="assertive" className={styles.ssep_srOnly}>
             {message?.kind === 'error' ? message.text : ''}
         </div>
         {message && (
-            <div aria-hidden="true" data-ssep-message={message.kind} className={`${styles.ssep_message} ${styles[`ssep_message_${message.kind}`]}`}>
+            <div aria-hidden="true" data-ssep-message={message.kind} className={[styles.ssep_message, styles[`ssep_message_${message.kind}`]].join(' ')}>
                 {message.text}
             </div>
         )}

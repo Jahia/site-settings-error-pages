@@ -5,6 +5,7 @@
   "description": "Settings of the error pages of a Jahia site",
   "scripts": {
     "build": "vite build",
+    "build:production": "yarn test && yarn build",
     "watch": "vite build --watch",
     "clean": "rimraf *.log src/main/resources/javascript/apps",
     "clean:all": "yarn clean && rimraf node_modules node",
