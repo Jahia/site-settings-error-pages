@@ -18,7 +18,7 @@ final class SiteErrorPagesAccess {
 
     private static final String SITE_TYPE = "jnt:virtualsite";
     // The key becomes a part of a path and of a query
-    private static final Pattern SITE_KEY = Pattern.compile("[A-Za-z0-9_][A-Za-z0-9_.-]*");
+    private static final Pattern SITE_KEY = Pattern.compile("\\w[\\w.-]*");
 
     private SiteErrorPagesAccess() {
     }
