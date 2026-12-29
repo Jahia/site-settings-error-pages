@@ -4,7 +4,7 @@ import {addTitledPage, clearErrorPages, mappedTarget, settingsUrl, useSite} from
 import {message, openSettings, pageTitle, pickPage, save} from '../utils/settingsPage';
 
 const SAVE = gql`
-    mutation ($siteKey: String!, $changes: [SiteErrorPageInput!]!) {
+    mutation ($siteKey: String!, $changes: [InputSiteErrorPage!]!) {
         siteErrorPages {
             save(siteKey: $siteKey, changes: $changes) {
                 published

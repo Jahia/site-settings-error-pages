@@ -5,7 +5,8 @@ import graphql.annotations.annotationTypes.GraphQLField;
 import graphql.annotations.annotationTypes.GraphQLName;
 import graphql.annotations.annotationTypes.GraphQLNonNull;
 
-@GraphQLName("SiteErrorPageInput")
+// The GraphQL provider adds a prefix to the name of an input type: InputSiteErrorPage
+@GraphQLName("SiteErrorPage")
 @GraphQLDescription("The new page of an HTTP status")
 public class GqlSiteErrorPageInput {
 

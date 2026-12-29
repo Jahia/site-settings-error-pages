@@ -15,7 +15,7 @@ export const GET_ERROR_PAGES = gql`
 `;
 
 export const SAVE_ERROR_PAGES = gql`
-    mutation saveSiteErrorPages($siteKey: String!, $changes: [SiteErrorPageInput!]!, $language: String) {
+    mutation saveSiteErrorPages($siteKey: String!, $changes: [InputSiteErrorPage!]!, $language: String) {
         siteErrorPages {
             save(siteKey: $siteKey, changes: $changes, language: $language) {
                 published
