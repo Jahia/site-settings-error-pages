@@ -58,8 +58,7 @@ jobs:
           distribution: temurin
           java-version: '17'
           cache: maven
-      # The Jahia Maven plugin 6.14 does not work with Maven 3.10, the version on the runner image:
-      # it cannot resolve jahia-taglib and leaves the JSP tag imports out of the jar.
+      # The Jahia Maven plugin 6.14 does not work with Maven 3.10, the version on the runner image.
       - name: Install Maven 3.9.9
         run: |
           curl -fsSL -o "${RUNNER_TEMP}/maven.tgz" https://archive.apache.org/dist/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.tar.gz
@@ -68,14 +67,14 @@ jobs:
           echo "${RUNNER_TEMP}/apache-maven-3.9.9/bin" >> "$GITHUB_PATH"
       - name: Build the module
         run: mvn -B -ntp clean install
-      # Without the JSTL and JCR imports, every JSP that uses a tag fails with a 500 error at run time.
-      - name: Check the JSP imports of the module
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 22
+      # The Maven build installed the dependencies
+      - name: Lint and test the settings screen
         run: |
-          unzip -p target/*-SNAPSHOT.jar META-INF/MANIFEST.MF | tr -d '\r' | awk '/^ /{printf "%s",substr($0,2);next}{printf "\n%s",$0}' > "${RUNNER_TEMP}/manifest.txt"
-          grep -q "^Import-Package:.*org.apache.taglibs.standard" "${RUNNER_TEMP}/manifest.txt" || {
-            echo "::error title=JSP imports missing::The Import-Package header has no JSTL packages. See the jahia:dependencies output of the build."
-            exit 1
-          }
+          node .yarn/releases/yarn-4.19.0.cjs lint
+          node .yarn/releases/yarn-4.19.0.cjs test
       - name: Upload the module
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:

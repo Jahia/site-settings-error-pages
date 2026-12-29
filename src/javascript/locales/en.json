@@ -1,0 +1,43 @@
+{
+  "label": {
+    "sitesettingserrorpages": "Error Pages Management",
+    "description": "Choose the page that this site shows for each error. A status without a page shows the default error page of Jahia.",
+    "caption": "Page of each error",
+    "status": "Error",
+    "page": "Page name",
+    "actions": "Actions",
+    "select": "Select",
+    "selectFor": "Select a page for the error {{status}}",
+    "modify": "Edit",
+    "modifyFor": "Edit the page of the error {{status}}",
+    "remove": "Remove",
+    "removeFor": "Remove the page of the error {{status}}",
+    "noPage": "No page",
+    "missing": "The page no longer exists",
+    "save": "Save",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "loading": "Loading the error pages…",
+    "retry": "Retry"
+  },
+  "statuses": {
+    "400": "Bad request",
+    "401": "Login required",
+    "403": "Access denied",
+    "404": "Page not found",
+    "500": "Server error"
+  },
+  "messages": {
+    "saved": "The error pages are saved and published.",
+    "cancelled": "The changes are discarded.",
+    "removed": "The page of the error {{status}} is removed. Save to apply the change.",
+    "selected": "The page “{{title}}” is selected for the error {{status}}. Save to apply the change."
+  },
+  "errors": {
+    "load": "The error pages cannot be loaded.",
+    "save": "The error pages are not saved. Try again, or ask your administrator to check the server log.",
+    "notPublished": "The error pages are saved but not published: visitors still see the previous ones. Save again to publish them.",
+    "picker": "The page picker is not available. Reload the page.",
+    "foreignPage": "Choose a page of this site."
+  }
+}

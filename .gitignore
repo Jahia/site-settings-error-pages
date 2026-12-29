@@ -16,3 +16,20 @@ target
 
 # Jahia DX Studio
 repository.xml.generated
+
+# Node and front-end build
+node_modules
+node
+yarn-error.log
+bom
+coverage
+**/install-state.gz
+# `yarn build` writes the bundle and the locales here; their source is src/javascript
+src/main/resources/javascript
+
+# Vite and Module Federation temporary files
+.__*
+
+# Yarn 4: keep only the release binary
+.yarn/*
+!.yarn/releases

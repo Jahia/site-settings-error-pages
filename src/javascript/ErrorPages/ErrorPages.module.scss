@@ -1,0 +1,103 @@
+// Text colours have a contrast of 7:1 or more on their background (WCAG 2.2 AAA).
+$text: #293136;
+$danger: #8a0018;
+$border: #767676;
+
+.ssep_srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+// LayoutContent wraps its flex column: without this, the content does not take the width of the page.
+.ssep_layout {
+  flex-wrap: nowrap;
+  width: 100%;
+
+  *:focus-visible {
+    outline: 2px solid #07c;
+    outline-offset: 2px;
+  }
+}
+
+.ssep_card {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.ssep_message {
+  margin-bottom: var(--moon-spacing-medium, 16px);
+  padding: var(--moon-spacing-small, 8px) var(--moon-spacing-medium, 16px);
+  border: 1px solid;
+  border-radius: 4px;
+}
+
+.ssep_message_success {
+  background: #e6f6ec;
+  color: #0d4a34;
+}
+
+.ssep_message_error {
+  background: #fde9eb;
+  color: #7a0016;
+}
+
+.ssep_message_info {
+  background: #eef6fb;
+  color: #0b4560;
+}
+
+.ssep_description {
+  margin: 0 0 var(--moon-spacing-large, 24px);
+  color: $text;
+}
+
+.ssep_table {
+  width: 100%;
+  border-collapse: collapse;
+  color: $text;
+
+  th,
+  td {
+    padding: var(--moon-spacing-small, 8px) var(--moon-spacing-medium, 16px) var(--moon-spacing-small, 8px) 0;
+    border-bottom: 1px solid $border;
+    text-align: left;
+    vertical-align: middle;
+  }
+}
+
+.ssep_status,
+.ssep_pageTitle {
+  display: block;
+  font-weight: 700;
+}
+
+.ssep_statusName,
+.ssep_path {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.ssep_pageTitle,
+.ssep_path {
+  overflow-wrap: anywhere;
+}
+
+.ssep_noPage {
+  font-style: italic;
+}
+
+.ssep_missing {
+  color: $danger;
+}
+
+.ssep_actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--moon-spacing-small, 8px);
+}
