@@ -18,7 +18,8 @@ $border: #767676;
   flex-wrap: nowrap;
   width: 100%;
 
-  *:focus-visible {
+  // The focus outline of Moonstone is too pale on white. The repeated pseudo-class outranks it.
+  *:focus-visible:focus-visible:focus-visible {
     outline: 2px solid #07c;
     outline-offset: 2px;
   }

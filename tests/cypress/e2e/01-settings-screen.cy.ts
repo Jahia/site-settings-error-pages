@@ -63,6 +63,8 @@ describe('The error pages settings screen', () => {
             pageTitle('403').should('have.text', 'Forbidden');
             clickAction('403', 'clear');
             shouldHaveNoPage('403');
+            // The focus moves to the other button of the row, with an outline that is visible on white
+            cy.focused().should('have.attr', 'id', 'ssep-select-403').and('have.css', 'outline-color', 'rgb(0, 119, 204)');
             save();
             message('success').should('exist');
             mappedTarget(siteKey, '403').should('equal', null);
